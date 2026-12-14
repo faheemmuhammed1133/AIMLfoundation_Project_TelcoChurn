@@ -1,0 +1,33 @@
+feature,observed_group,mean_shap,customer_count
+Contract,Month-to-month,0.5992416739463806,224
+Contract,One year,-0.8750767111778259,75
+Contract,Two year,-1.4825040102005005,101
+Dependents,No,0.23340117931365967,297
+Dependents,Yes,-1.5685465335845947,103
+Tenure Months,"(0.999, 6.0]",0.5109919905662537,102
+Tenure Months,"(29.0, 55.0]",-0.35797807574272156,102
+Tenure Months,"(55.0, 72.0]",-0.651872456073761,96
+Tenure Months,"(6.0, 29.0]",-0.0345015749335289,100
+Monthly Charges,"(18.698999999999998, 25.988]",-0.3655003607273102,100
+Monthly Charges,"(25.988, 68.625]",-0.17242220044136047,100
+Monthly Charges,"(68.625, 89.088]",-0.11803422123193741,100
+Monthly Charges,"(89.088, 116.6]",0.2938697934150696,100
+Internet Service,DSL,-0.23054030537605286,137
+Internet Service,Fiber optic,0.1935952752828598,167
+Internet Service,No,-0.2392737865447998,96
+Online Security,No,0.1651240885257721,200
+Online Security,No internet service,-0.27778151631355286,96
+Online Security,Yes,-0.24458736181259155,104
+Tech Support,No,0.14335162937641144,197
+Tech Support,No internet service,-0.24103279411792755,96
+Tech Support,Yes,-0.22196008265018463,107
+Payment Method,Bank transfer (automatic),-0.16418790817260742,68
+Payment Method,Credit card (automatic),-0.16235150396823883,95
+Payment Method,Electronic check,0.21385504305362701,136
+Payment Method,Mailed check,-0.17900227010250092,101
+Total Charges,"(1293.45, 3470.775]",-0.1624985933303833,100
+Total Charges,"(19.049, 307.725]",0.15587350726127625,100
+Total Charges,"(307.725, 1293.45]",0.057822633534669876,100
+Total Charges,"(3470.775, 8312.75]",-0.25422224402427673,100
+Partner,No,-0.08717761933803558,207
+Partner,Yes,0.11881980299949646,193

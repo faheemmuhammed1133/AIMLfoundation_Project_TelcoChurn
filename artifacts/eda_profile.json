@@ -1,0 +1,29 @@
+{
+  "rows": 7043,
+  "columns": 33,
+  "churn_rate": 0.2653698707936959,
+  "target_counts": {
+    "Stayed": 5174,
+    "Churned": 1869
+  },
+  "missing_total_charges_after_numeric_conversion": 11,
+  "duplicate_customer_ids": 0,
+  "contract_churn_rate": {
+    "Month-to-month": 0.4270967741935484,
+    "One year": 0.11269517990495587,
+    "Two year": 0.02831858407079646
+  },
+  "payment_method_churn_rate": {
+    "Electronic check": 0.4528541226215645,
+    "Mailed check": 0.19106699751861042,
+    "Bank transfer (automatic)": 0.16709844559585493,
+    "Credit card (automatic)": 0.15243101182654403
+  },
+  "tenure_band_churn_rate": {
+    "0-6 months": 0.5293720459149224,
+    "7-12 months": 0.3588652482269504,
+    "13-24 months": 0.287109375,
+    "25-48 months": 0.2038895859473024,
+    "49-72 months": 0.09513175524787852
+  }
+}

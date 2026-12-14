@@ -1,0 +1,103 @@
+{
+  "dataset": {
+    "path": "Telco_customer_churn.xlsx",
+    "rows": 7043,
+    "target_churn_count": 1869,
+    "target_churn_rate": 0.2653698707936959,
+    "total_charges_coercion_missing": 11,
+    "split": {
+      "train": 5634,
+      "test": 1409,
+      "random_state": 42
+    }
+  },
+  "class_weighting_logistic_regression": {
+    "unweighted": {
+      "accuracy_at_0_5": 0.8034066713981547,
+      "precision_at_0_5": 0.653968253968254,
+      "recall_at_0_5": 0.5508021390374331,
+      "roc_auc": 0.8516598207135292,
+      "average_precision": 0.658060142605271,
+      "precision_at_500": 0.548,
+      "recall_at_500": 0.732620320855615,
+      "test_positive_count": 374,
+      "test_customer_count": 1409,
+      "k_used_for_top_500": 500
+    },
+    "class_weight_balanced": {
+      "accuracy_at_0_5": 0.7551454932576295,
+      "precision_at_0_5": 0.5258467023172906,
+      "recall_at_0_5": 0.7887700534759359,
+      "roc_auc": 0.8522384975070397,
+      "average_precision": 0.6612969567839311,
+      "precision_at_500": 0.55,
+      "recall_at_500": 0.7352941176470589,
+      "test_positive_count": 374,
+      "test_customer_count": 1409,
+      "k_used_for_top_500": 500
+    }
+  },
+  "random_forest": {
+    "best_cv_average_precision": 0.6777692006319901,
+    "best_params": {
+      "classifier__max_depth": 6,
+      "classifier__max_features": 1.0,
+      "classifier__min_samples_leaf": 6,
+      "classifier__min_samples_split": 4,
+      "classifier__n_estimators": 204
+    },
+    "test": {
+      "accuracy_at_0_5": 0.7551454932576295,
+      "precision_at_0_5": 0.5252173913043479,
+      "recall_at_0_5": 0.8074866310160428,
+      "roc_auc": 0.8523896251517735,
+      "average_precision": 0.6642587899541379,
+      "precision_at_500": 0.556,
+      "recall_at_500": 0.7433155080213903,
+      "test_positive_count": 374,
+      "test_customer_count": 1409,
+      "k_used_for_top_500": 500
+    }
+  },
+  "xgboost": {
+    "best_cv_average_precision": 0.6885239212527153,
+    "best_params": {
+      "classifier__colsample_bytree": 0.8063620858161824,
+      "classifier__learning_rate": 0.055816258345394,
+      "classifier__max_depth": 4,
+      "classifier__min_child_weight": 3,
+      "classifier__n_estimators": 200,
+      "classifier__reg_lambda": 7.257748551112175,
+      "classifier__subsample": 0.9328561729699858
+    },
+    "scale_pos_weight": 2.768561872909699,
+    "test": {
+      "accuracy_at_0_5": 0.7551454932576295,
+      "precision_at_0_5": 0.5256637168141592,
+      "recall_at_0_5": 0.7941176470588235,
+      "roc_auc": 0.8553566354077862,
+      "average_precision": 0.6714693976616913,
+      "precision_at_500": 0.552,
+      "recall_at_500": 0.7379679144385026,
+      "test_positive_count": 374,
+      "test_customer_count": 1409,
+      "k_used_for_top_500": 500
+    }
+  },
+  "champion": {
+    "name": "xgboost_tuned_weighted",
+    "test": {
+      "accuracy_at_0_5": 0.7551454932576295,
+      "precision_at_0_5": 0.5256637168141592,
+      "recall_at_0_5": 0.7941176470588235,
+      "roc_auc": 0.8553566354077862,
+      "average_precision": 0.6714693976616913,
+      "precision_at_500": 0.552,
+      "recall_at_500": 0.7379679144385026,
+      "test_positive_count": 374,
+      "test_customer_count": 1409,
+      "k_used_for_top_500": 500
+    },
+    "selection": "highest 3-fold CV average precision on training split"
+  }
+}

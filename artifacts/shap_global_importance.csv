@@ -1,0 +1,21 @@
+feature,mean_abs_shap
+Contract,0.8739845
+Dependents,0.57720107
+Tenure Months,0.41998532
+Monthly Charges,0.25457922
+Internet Service,0.2172118
+Online Security,0.21282624
+Tech Support,0.18782288
+Payment Method,0.18437922
+Total Charges,0.17124054
+Partner,0.10974853
+Paperless Billing,0.10618459
+Multiple Lines,0.09741361
+Tenure Band,0.06726284
+Streaming Movies,0.059819754
+Online Backup,0.059691414
+Streaming TV,0.05158505
+Gender,0.031735033
+Phone Service,0.026969023
+Senior Citizen,0.01692749
+Device Protection,0.01040726

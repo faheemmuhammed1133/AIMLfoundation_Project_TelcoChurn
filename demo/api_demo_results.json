@@ -1,0 +1,123 @@
+{
+  "individual_requests": [
+    {
+      "request_customer_id": "DEMO-001",
+      "http_status": 200,
+      "response": {
+        "model_name": "xgboost_tuned_weighted",
+        "count": 1,
+        "customers": [
+          {
+            "customer_id": "DEMO-001",
+            "churn_probability": 0.631287,
+            "risk_band": "high",
+            "risk_rank": 1
+          }
+        ]
+      }
+    },
+    {
+      "request_customer_id": "DEMO-002",
+      "http_status": 200,
+      "response": {
+        "model_name": "xgboost_tuned_weighted",
+        "count": 1,
+        "customers": [
+          {
+            "customer_id": "DEMO-002",
+            "churn_probability": 0.711584,
+            "risk_band": "high",
+            "risk_rank": 1
+          }
+        ]
+      }
+    },
+    {
+      "request_customer_id": "DEMO-003",
+      "http_status": 200,
+      "response": {
+        "model_name": "xgboost_tuned_weighted",
+        "count": 1,
+        "customers": [
+          {
+            "customer_id": "DEMO-003",
+            "churn_probability": 0.875719,
+            "risk_band": "high",
+            "risk_rank": 1
+          }
+        ]
+      }
+    },
+    {
+      "request_customer_id": "DEMO-004",
+      "http_status": 200,
+      "response": {
+        "model_name": "xgboost_tuned_weighted",
+        "count": 1,
+        "customers": [
+          {
+            "customer_id": "DEMO-004",
+            "churn_probability": 0.05714,
+            "risk_band": "watch",
+            "risk_rank": 1
+          }
+        ]
+      }
+    },
+    {
+      "request_customer_id": "DEMO-005",
+      "http_status": 200,
+      "response": {
+        "model_name": "xgboost_tuned_weighted",
+        "count": 1,
+        "customers": [
+          {
+            "customer_id": "DEMO-005",
+            "churn_probability": 0.436136,
+            "risk_band": "watch",
+            "risk_rank": 1
+          }
+        ]
+      }
+    }
+  ],
+  "batch_ranking_request": {
+    "http_status": 200,
+    "response": {
+      "model_name": "xgboost_tuned_weighted",
+      "count": 5,
+      "customers": [
+        {
+          "customer_id": "DEMO-003",
+          "churn_probability": 0.875719,
+          "risk_band": "high",
+          "risk_rank": 1
+        },
+        {
+          "customer_id": "DEMO-002",
+          "churn_probability": 0.711584,
+          "risk_band": "high",
+          "risk_rank": 2
+        },
+        {
+          "customer_id": "DEMO-001",
+          "churn_probability": 0.631287,
+          "risk_band": "high",
+          "risk_rank": 3
+        },
+        {
+          "customer_id": "DEMO-005",
+          "churn_probability": 0.436136,
+          "risk_band": "watch",
+          "risk_rank": 4
+        },
+        {
+          "customer_id": "DEMO-004",
+          "churn_probability": 0.05714,
+          "risk_band": "watch",
+          "risk_rank": 5
+        }
+      ]
+    }
+  }
+}
